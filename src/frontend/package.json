@@ -15,11 +15,11 @@
     "@types/node": "^16.18.126",
     "@types/react": "^18.3.23",
     "@types/react-dom": "^18.3.7",
-    "axios": "^1.11.0",
+    "axios": "^1.13.5",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^7.6.0",
+    "react-router-dom": "^7.13.1",
     "rehype-prism": "^2.3.3",
     "remark-gfm": "^4.0.1",
     "web-vitals": "^2.1.4"
@@ -65,7 +65,7 @@
     "eslint-plugin-react": "^7.37.5",
     "jsdom": "^26.1.0",
     "typescript": "^5.8.3",
-    "vite": "^7.1.2",
+    "vite": "^7.3.1",
     "vitest": "^3.2.4"
   }
 }
